@@ -37,4 +37,4 @@ El avance de los cursos se sincroniza en [google-developer-program-cursos](https
 
 - El perfil de desarrollador tiene una sola cuenta de Google vinculada y activa: la misma que usa Google Skills. Por eso las insignias de Skills que se ganen aparecerán junto a las de este perfil.
 - El perfil está en modo público.
-- Conexiones opcionales sin activar: Google Cloud y Firebase, y AI Studio.
+- Conexiones activadas el 2026-12-09: Google Cloud y Firebase (muestra los proyectos propios y en los que colaboras) y AI Studio (permite al programa leer los datos de tus aplicaciones). Se pueden desactivar en los ajustes del perfil.
