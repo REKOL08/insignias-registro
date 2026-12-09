@@ -8,13 +8,13 @@ _Última actualización: 2026-12-09_
 
 | Plataforma | Estado | Insignias confirmadas | Bitácora |
 |---|---|---|---|
-| GitHub Achievements | En curso | 4 observadas en el perfil: Pull Shark (x2), YOLO, Quickdraw | [plataformas/github.md](plataformas/github.md) |
-| Google Developer Program | En curso | Por confirmar en el perfil | [plataformas/google-developer-program.md](plataformas/google-developer-program.md) |
+| GitHub Achievements | En curso | 4 observadas: Pull Shark (x2), YOLO, Quickdraw | [plataformas/github.md](plataformas/github.md) |
+| Google Developer Program | En curso | 7 en el perfil público g.dev/rekol08dev | [plataformas/google-developer-program.md](plataformas/google-developer-program.md) |
 | Google Skills | Por iniciar | Ninguna registrada | [plataformas/google-skills.md](plataformas/google-skills.md) |
 | Kaggle | Por evaluar | Ninguna registrada | pendiente |
 | OpenSSF Best Practices (repos propios) | Por evaluar | Ninguna registrada | pendiente |
 | Google Colab | Sin sistema de insignias encontrado | n/a | pendiente de verificar |
-| Koha | Sin sistema oficial encontrado | n/a | el reconocimiento viene de contribuciones |
+| Koha | Sin sistema oficial de insignias encontrado | n/a | Aporte declarado en el perfil: traducción al español. Falta documentar evidencia. |
 
 Los cursos del Google Developer Program tienen su propio tablero en [google-developer-program-cursos](https://github.com/REKOL08/google-developer-program-cursos).
 
