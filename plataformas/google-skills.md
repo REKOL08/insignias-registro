@@ -1,27 +1,44 @@
 # Google Skills (antes Cloud Skills Boost)
 
-Perfil público: **pendiente de enlazar** (hay que activar la opción de perfil de insignias público en la plataforma).
+Perfil: **no es público todavía** (la propia plataforma lo indica). Hacerlo público requiere cambiar la configuración de la cuenta en https://www.skills.google/my_account/profile y es una decisión pendiente.
 
-_Última revisión: 2026-12-09_
+_Última revisión: 2026-12-09. Miembro desde 2026, 1264 puntos._
+
+## Estado actual en la cuenta
+
+| Sección | Estado |
+|---|---|
+| Certificaciones | Ninguna |
+| Insignias de habilidad | Ninguna visible |
+| Completaciones | 6 |
+
+## Completaciones obtenidas
+
+Todas muestran fecha del 24 de octubre de 2026 (hora del este de EE. UU.).
+
+| Curso | Fecha |
+|---|---|
+| Explorando la transformación de datos con Google Cloud | 2026-10-24 |
+| Transformación digital con Google Cloud | 2026-10-24 |
+| Introducción a la generación de imágenes | 2026-10-24 |
+| IA responsable: Aplicación de los principios de la IA con Google Cloud | 2026-10-24 |
+| Introducción a los modelos de lenguaje a gran escala | 2026-10-24 |
+| Introducción a la IA generativa | 2026-10-24 |
+
+Nota: no verifiqué si estas completaciones también emiten insignia compartible. La pestaña de certificaciones está vacía.
 
 ## Qué se observó en fuentes públicas
 
 - Las insignias de habilidad se obtienen con cursos y laboratorios prácticos, o directamente con el reto final.
 - Algunos perfiles públicos muestran insignias mensuales del programa Arcade: Base Camp, Trivia semanal y Certification Zone. Falta confirmar en el sitio si siguen activas y sus fechas.
 - Parte del contenido otorga insignias verificables de Credly, enlazables en LinkedIn.
-- Hay una insignia llamada Develop with Apps Script and AppSheet vista en un perfil de otra persona. Hay que verificar si sigue disponible.
+- La plataforma indica que la recertificación se hace completando cursos y laboratorios, sin examen.
 
 ## Plan de trabajo
 
 | Prioridad | Acción | Estado |
 |---|---|---|
-| 1 | Crear o ubicar la cuenta y hacer público el perfil de insignias | Por iniciar |
+| 1 | Decidir si el perfil se hace público para poder enlazarlo como evidencia | Pendiente de decisión |
 | 2 | Confirmar qué programas mensuales están activos (Arcade) y su calendario | Por verificar |
-| 3 | Empezar por contenido afín a tu trabajo: Apps Script, AppSheet, BigQuery, IA generativa | Por iniciar |
+| 3 | Conseguir insignias de habilidad con laboratorios afines a tu trabajo: Apps Script, AppSheet, BigQuery, IA generativa | Por iniciar |
 | 4 | Enlazar Credly con LinkedIn cuando haya insignias verificables | Por iniciar |
-
-## Insignias obtenidas
-
-| Insignia | Fecha | Evidencia |
-|---|---|---|
-| _Ninguna registrada todavía_ | | |
