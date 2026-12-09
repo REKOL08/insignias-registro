@@ -32,3 +32,9 @@ La ayuda del programa indica que se ganan completando contenido de aprendizaje (
 | Otras comunidades | Explorar comunidades o programas del Google Developer Program con insignia de membresía | Por explorar |
 
 El avance de los cursos se sincroniza en [google-developer-program-cursos](https://github.com/REKOL08/google-developer-program-cursos).
+
+## Cuentas y vinculaciones (revisado 2026-12-09)
+
+- El perfil de desarrollador tiene una sola cuenta de Google vinculada y activa: la misma que usa Google Skills. Por eso las insignias de Skills que se ganen aparecerán junto a las de este perfil.
+- El perfil está en modo público.
+- Conexiones opcionales sin activar: Google Cloud y Firebase, y AI Studio.
