@@ -4,6 +4,11 @@ Registro y bitácora de insignias y credenciales de **Alejandro Labrada (REKOL08
 
 _Última actualización: 2026-12-09_
 
+## Empieza aquí
+
+- [enlaces/cursos.md](enlaces/cursos.md): cursos y laboratorios con su enlace, en orden de prioridad.
+- [enlaces/perfiles.md](enlaces/perfiles.md): todos mis perfiles, públicos y de gestión.
+
 ## Mis perfiles
 
 | Plataforma | Enlace |
