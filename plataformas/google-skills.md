@@ -42,3 +42,16 @@ Nota: no verifiqué si estas completaciones también emiten insignia compartible
 | 2 | Confirmar qué programas mensuales están activos (Arcade) y su calendario | Por verificar |
 | 3 | Conseguir insignias de habilidad con laboratorios afines a tu trabajo: Apps Script, AppSheet, BigQuery, IA generativa | Por iniciar |
 | 4 | Enlazar Credly con LinkedIn cuando haya insignias verificables | Por iniciar |
+
+## Insignias de habilidad disponibles en el catálogo (revisado 2026-12-09)
+
+Búsqueda "apps script" en el catálogo: 17 resultados. Dos son cursos marcados con **Insignia de habilidad**:
+
+| Curso | Duración indicada | Estado |
+|---|---|---|
+| Desarrollar con Apps Script y AppSheet | 45 minutos | Por iniciar |
+| Integrar datos de BigQuery y Google Workspace mediante Apps Script | 30 minutos | Por iniciar |
+
+Laboratorio de desafío relacionado: Desarrolla con Apps Script y AppSheet: Laboratorio de desafíos (30 minutos). Según la descripción, pone a prueba lo aprendido en los laboratorios de la insignia.
+
+Los cursos se hacen con la cuenta personal: la insignia certifica habilidad propia, así que cada laboratorio lo completa quien será titular de la credencial.
