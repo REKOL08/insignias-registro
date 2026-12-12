@@ -4,6 +4,8 @@ Perfil: https://www.coursera.org (cuenta de Alejandro Labrada). Los certificados
 
 Última revisión: 2026-12-12.
 
+Perfil de Credly (insignias de los 8 cursos, aceptadas el 2026-12-12): https://www.credly.com/users/alejandro-labrada-jimenez
+
 Certificado profesional obtenido
 
 | Certificado | Emisor | Fecha | Estado | Evidencia |
