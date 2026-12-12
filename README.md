@@ -2,7 +2,7 @@
 
 Registro y bitácora de insignias y credenciales de **Alejandro Labrada (REKOL08)**: GitHub, Google Developer Program, Google Skills, Kaggle y otras plataformas.
 
-_Última actualización: 2026-12-09_
+_Última actualización: 2026-12-12_
 
 ## Empieza aquí
 
@@ -27,6 +27,7 @@ _Última actualización: 2026-12-09_
 | GitHub Achievements | En curso | 4 observadas: Pull Shark (x2), YOLO, Quickdraw | [plataformas/github.md](plataformas/github.md) |
 | Google Developer Program | En curso | 7 en el perfil público g.dev/rekol08dev | [plataformas/google-developer-program.md](plataformas/google-developer-program.md) |
 | Google Skills | En curso | 6 completaciones de cursos, 0 insignias de habilidad | [plataformas/google-skills.md](plataformas/google-skills.md) |
+| Coursera | Obtenido | Certificado Profesional de Google AI y 8 cursos (ver LinkedIn) | plataformas/coursera.md |
 | Kaggle | Por evaluar | Ninguna registrada | pendiente |
 | OpenSSF Best Practices (repos propios) | Por evaluar | Ninguna registrada | pendiente |
 | Google Colab | Sin sistema de insignias encontrado | n/a | pendiente de verificar |
