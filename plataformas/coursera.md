@@ -41,4 +41,5 @@ Notas
 
 - Fuente de las fechas y del estado: página "Mi aprendizaje, Certificados" de Coursera, revisada el 2026-12-12. La fecha exacta del día no está registrada aquí; Coursera la muestra en cada certificado.
 - Los 9 certificados se agregaron a LinkedIn el 2026-12-12.
-- Pendiente: AWS Cloud Technical Essentials (en curso), Crash Course on Python y Generative AI for University Leaders (sin empezar).
+- En curso con la beca: Certificado Profesional de Análisis de Datos de Google (8 cursos), inscrito el 2026-12-12; curso 1 en el Módulo 1.
+- Fuera del catálogo de la beca: AWS Cloud Technical Essentials (en curso), Crash Course on Python y Generative AI for University Leaders (sin empezar).
