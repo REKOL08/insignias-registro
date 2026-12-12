@@ -4,7 +4,7 @@ Perfil: https://www.coursera.org (cuenta de Alejandro Labrada). Los certificados
 
 Última revisión: 2026-12-12.
 
-Perfil de Credly (insignias de los 8 cursos, aceptadas el 2026-12-12): https://www.credly.com/users/alejandro-labrada-jimenez
+Perfil de Credly (11 insignias: 8 de Google AI y 3 de IBM, aceptadas el 2026-12-12): https://www.credly.com/users/alejandro-labrada-jimenez
 
 Certificado profesional obtenido
 
@@ -24,6 +24,18 @@ Cursos del certificado (8 de 8 completados)
 | 6 | AI for Data Analysis | Google | 2026-12 | Obtenido |
 | 7 | AI for App Building | Google | 2026-12 | Obtenido |
 | 8 | AI for App Deployment | Google | 2026-12 | Obtenido |
+
+Otros cursos completados
+
+| Curso | Emisor | Fecha | Certificado | Insignia Credly |
+|---|---|---|---|---|
+| AI Foundations: How Artificial Intelligence Works | IBM | 2025-11 | LinkedIn | Artificial Intelligence Essentials V2 |
+| Generative AI Essentials: From Fundamentals to Real-World Applications | IBM | 2025-11 | LinkedIn | Generative AI Essentials |
+| Prompt Engineering for Generative AI: Build Better AI Prompts | IBM | 2025-11 | LinkedIn | Generative AI: Prompt Engineering |
+| Cómo resolver problemas y tomar decisiones con eficacia | University of California, Irvine | 2025-11 | LinkedIn | Ninguna registrada |
+| Fundamentals of Machine Learning and Artificial Intelligence | Amazon Web Services | 2025-10 | Coursera no muestra certificado | Ninguna registrada |
+
+Especialización IBM AI Foundations for Everyone: 3 de 4 cursos. Falta Building AI-Powered Chatbots Without Programming.
 
 Notas
 
