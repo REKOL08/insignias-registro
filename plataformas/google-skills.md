@@ -1,8 +1,8 @@
 # Google Skills (antes Cloud Skills Boost)
 
-Perfil: **no es público todavía** (la propia plataforma lo indica). Hacerlo público requiere cambiar la configuración de la cuenta en https://www.skills.google/my_account/profile y es una decisión pendiente.
+Perfil: **público** (verificado el 2026-12-12): https://www.skills.google/public_profiles/6b6b2920-fff7-4f5c-8163-fd67af8ec1a9 . Está enlazado desde el perfil de GitHub.
 
-_Última revisión: 2026-12-09. Miembro desde 2026, 1264 puntos._
+_Última revisión: 2026-12-12. Miembro desde 2026, Liga de Plata, 2274 puntos (el 2026-12-09 eran 1264)._
 
 ## Estado actual en la cuenta
 
